@@ -28,11 +28,13 @@ Software engineer by title, optimistic philosopher by preference. My path throug
 
 ## What I think about
 
-The work I care about sits where hard engineering meets a clear reason to do it well. Agent and cloud infrastructure, and the parts of software that quietly hold everything else up. I believe optimism is a discipline, not a mood, and that the best software leaves people a little better than it found them.
+I love seeing how AI agents are reshaping infrastructure. So much of what we use today grew out of decisions people made 30 years ago, when humans built tools for other humans. Now agents are helping build the infrastructure they use. What would we design differently if the developer reading the docs, spinning up a machine, and debugging a failed deployment were an agent?
 
 ## What I'm building
 
-🏗️ **[InsForge](https://github.com/InsForge)** — an open-source, AI-native backend platform. Auth, database, storage, functions, and payments, put together so builders can ship a product without first rebuilding their infrastructure.
+🏗️ **[InsForge](https://github.com/InsForge/InsForge)** (⭐ **13k+ GitHub stars**) — an open-source, AI-native backend platform that brings auth, database, storage, functions, and payments together so builders can ship without rebuilding their infrastructure.
+
+📦 **Instabox** — cloud computers for AI agents. Each agent gets a full Linux machine where it can run code, install tools, and keep working on long-running tasks.
 
 ## Tools I reach for
 
