@@ -34,7 +34,7 @@ I love seeing how AI agents are reshaping infrastructure. So much of what we use
 
 🏗️ **[InsForge](https://github.com/InsForge/InsForge)** (⭐ **13k+ GitHub stars**) — an open-source, AI-native backend platform that brings auth, database, storage, functions, and payments together so builders can ship without rebuilding their infrastructure.
 
-📦 **Instabox** — cloud computers for AI agents. Each agent gets a full Linux machine where it can run code, install tools, and keep working on long-running tasks.
+📦 **[Instabox](https://instabox.sh)** — cloud computers for AI agents. Each agent gets a full Linux machine where it can run code, install tools, and keep working on long-running tasks.
 
 ## Tools I reach for
 
